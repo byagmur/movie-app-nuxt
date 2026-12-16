@@ -1,59 +1,64 @@
-# Movie App (Nuxt 3)
+# Movie App
 
-[TMDB](https://www.themoviedb.org/) API'sini kullanan, Nuxt 3 ile geliştirilmiş film ve dizi keşif uygulaması.
+A movie and TV show discovery app built with Nuxt 3 and the [TMDB](https://www.themoviedb.org/) API.
 
-## Ekran Görüntüleri
+## Features
 
-### Ana Sayfa (Popüler ve En Çok Puan Alan Filmler)
-![Ana sayfa](docs/screenshots/home.jpg)
+### Browse popular and top-rated titles
 
-### Diziler
-![Diziler](docs/screenshots/tv.jpg)
+Carousels of popular and top-rated movies and TV shows, with the rating on each poster.
 
-### Arama
-![Arama](docs/screenshots/search.jpg)
+![Home](docs/screenshots/home.jpg)
 
-### Detay Sayfası
-![Detay](docs/screenshots/detail.jpg)
+### Search
 
-### Karanlık Mod
-![Karanlık mod](docs/screenshots/dark.jpg)
+Search movies from a modal, with paginated results.
 
-## Özellikler
+![Search](docs/screenshots/search.jpg)
 
-- Popüler ve en çok puan alan film / dizi listeleri (carousel)
-- Film ve dizi arasında geçiş
-- Arama modalı ve sayfalama (pagination)
-- Detay sayfası (özet, puan, yıl, süre, fragman)
-- Açık / koyu tema
+### Details
 
-## Teknolojiler
+Overview, rating, release year, runtime and trailer for every title.
 
-- [Nuxt 3](https://nuxt.com/) + Vue 3
+![Details](docs/screenshots/detail.jpg)
+
+### Also
+
+- Switch between Movies and TV
+- Light / dark theme
+
+## Tech Stack
+
+- [Nuxt 3](https://nuxt.com/) / Vue 3
 - [Nuxt UI](https://ui.nuxt.com/)
 - [Pinia](https://pinia.vuejs.org/)
 - [Swiper](https://swiperjs.com/)
-- TMDB API
 
-## Kurulum
+## Getting Started
+
+Install dependencies:
 
 ```bash
 pnpm install
 ```
 
-Proje kök dizininde bir `.env` dosyası oluşturup TMDB bilgilerinizi ekleyin
-([TMDB API ayarları](https://www.themoviedb.org/settings/api) sayfasındaki **API Read Access Token** gerekir):
+Create a `.env` file in the project root with your TMDB credentials (the **API Read Access Token** from your [TMDB API settings](https://www.themoviedb.org/settings/api)):
 
 ```env
 NUXT_TMDB_API_KEY=<api-key>
 NUXT_TMDB_TOKEN=<api-read-access-token>
 ```
 
-## Çalıştırma
+Start the dev server at `http://localhost:3000`:
 
 ```bash
-pnpm dev       # geliştirme sunucusu: http://localhost:3000
+pnpm dev
+```
+
+Other scripts:
+
+```bash
 pnpm build     # production build
-pnpm preview   # build'i önizleme
-pnpm lint      # eslint
+pnpm preview   # preview the production build
+pnpm lint      # run eslint
 ```
