@@ -1,75 +1,64 @@
-# Nuxt Minimal Starter
+# Movie App
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A movie and TV show discovery app built with Nuxt 3 and the [TMDB](https://www.themoviedb.org/) API.
 
-## Setup
+## Features
 
-Make sure to install dependencies:
+### Browse popular and top-rated titles
+
+Carousels of popular and top-rated movies and TV shows, with the rating on each poster.
+
+![Home](docs/screenshots/home.jpg)
+
+### Search
+
+Search movies from a modal, with paginated results.
+
+![Search](docs/screenshots/search.jpg)
+
+### Details
+
+Overview, rating, release year, runtime and trailer for every title.
+
+![Details](docs/screenshots/detail.jpg)
+
+### Also
+
+- Switch between Movies and TV
+- Light / dark theme
+
+## Tech Stack
+
+- [Nuxt 3](https://nuxt.com/) / Vue 3
+- [Nuxt UI](https://ui.nuxt.com/)
+- [Pinia](https://pinia.vuejs.org/)
+- [Swiper](https://swiperjs.com/)
+
+## Getting Started
+
+Install dependencies:
 
 ```bash
-# npm
-npm install
-
-# pnpm
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+Create a `.env` file in the project root with your TMDB credentials (the **API Read Access Token** from your [TMDB API settings](https://www.themoviedb.org/settings/api)):
 
-Start the development server on `http://localhost:3000`:
+```env
+NUXT_TMDB_API_KEY=<api-key>
+NUXT_TMDB_TOKEN=<api-read-access-token>
+```
+
+Start the dev server at `http://localhost:3000`:
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
 pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
-
-Build the application for production:
+Other scripts:
 
 ```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+pnpm build     # production build
+pnpm preview   # preview the production build
+pnpm lint      # run eslint
 ```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
